@@ -15,7 +15,7 @@ To recreate this project with the same configuration:
 
 ```sh
 # recreate this project
-npx sv@1.7.1 create --template minimal --types ts --add prettier vitest="usages:unit,component" playwright="demo:no" tailwindcss="plugins:none" --install npm aniversary
+npx sv@1.7.1 create --template minimal --types ts --add prettier eslint vitest="usages:unit,component" playwright="demo:no" tailwindcss="plugins:none" sveltekit-adapter="adapter:static" --install npm an
 ```
 
 ## Adding features
@@ -52,5 +52,3 @@ npm run build
 ```
 
 You can preview the production build with `npm run preview`.
-
-> To deploy your app, you may need to install an [adapter](https://svelte.dev/docs/kit/adapters) for your target environment.
