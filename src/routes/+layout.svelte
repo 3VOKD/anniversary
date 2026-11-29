@@ -4,6 +4,8 @@
 	import type { LayoutProps } from './$types';
 
 	let { children }: LayoutProps = $props();
+  export const prerender = true;
+  export const trailingSlash = 'always';
 </script>
 
 <svelte:head>
