@@ -1,11 +1,9 @@
-<script lang="ts">
+<script>
 	import './layout.css';
 	import favicon from '#lib/assets/favicon.svg';
-	import type { LayoutProps } from './$types';
 
-	let { children }: LayoutProps = $props();
-  export const prerender = true;
-  export const trailingSlash = 'always';
+	/** @type {{children: import('svelte').Snippet}} */
+	let { children } = $props();
 </script>
 
 <svelte:head>

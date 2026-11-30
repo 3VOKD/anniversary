@@ -15,7 +15,7 @@ To recreate this project with the same configuration:
 
 ```sh
 # recreate this project
-npx sv@1.7.1 create --template minimal --types ts --add prettier eslint vitest="usages:unit,component" playwright="demo:no" tailwindcss="plugins:none" sveltekit-adapter="adapter:static" --install npm an
+npx sv@1.7.1 create --template minimal --types jsdoc --add prettier eslint vitest="usages:unit,component" playwright="demo:no" tailwindcss="plugins:none" sveltekit-adapter="adapter:static" --install npm try
 ```
 
 ## Adding features
