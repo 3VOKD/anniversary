@@ -21,7 +21,11 @@ export default defineConfig({
         fallback: undefined,
         precompress: false,
         strict: true
-      })
+      }),
+      paths: {
+        // This dynamically reads the repository name from the environment variable during build
+        base: process.env.BASE_PATH ?? ''
+      }
     })
   ],
   test: {
