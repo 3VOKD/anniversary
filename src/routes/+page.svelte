@@ -39,5 +39,6 @@
 			<p class="text-center font-jac text-4xl text-black">What is this?</p>
 		</div>
 -->
+		<div class="absolute size-20 animate-spin bg-amber-200"></div>
 	</div>
 </section>

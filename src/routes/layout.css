@@ -12,3 +12,16 @@
     @apply bg-noir font-jac;
   }
 }
+
+@keyframes appear{
+  from:{
+    opacity:0;
+  }
+  to:{
+    opacity:1;
+  }
+}
+
+.app{
+  animation: appear 4s ease-in-out;
+}
