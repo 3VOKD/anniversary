@@ -2,7 +2,7 @@
 	//re
 
 	let pressed = $state(false);
-	let prepped = $state(true);
+	let prepped = $state(false);
 
 	function on_press() {
 		pressed = true;
@@ -25,7 +25,6 @@
 			allow="autoplay;fullscreen;cmaf"
 		></iframe>
 
-		<!--
 		<div
 			class="absolute flex h-1/3 w-[80%] flex-col items-center justify-center rounded-3xl bg-slat transition-all duration-1000 ease-in-out"
 			class:scale-100={!pressed}
@@ -38,6 +37,5 @@
 		>
 			<p class="text-center font-jac text-4xl text-black">What is this?</p>
 		</div>
--->
 	</div>
 </section>
