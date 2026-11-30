@@ -20,7 +20,7 @@
 			class:invisible={!prepped}
 			class:opacity-0={!prepped}
 			class:opacity-100={prepped}
-			src="/game/index.html"
+			src="game/index.html"
 			title="Godot Game"
 			allow="autoplay;fullscreen;cmaf"
 		></iframe>
@@ -39,6 +39,5 @@
 			<p class="text-center font-jac text-4xl text-black">What is this?</p>
 		</div>
 -->
-		<div class="absolute size-20 animate-spin bg-amber-200"></div>
 	</div>
 </section>
