@@ -4,6 +4,7 @@
 
 	/** @type {{children: import('svelte').Snippet}} */
 	let { children } = $props();
+  export const prerender = true;
 </script>
 
 <svelte:head>
