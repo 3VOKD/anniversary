@@ -1,39 +1,43 @@
 <script lang="ts">
-  //re
+	//re
 
-  let pressed=$state(false);
-  let prepped=$state(false);
+	let pressed = $state(false);
+	let prepped = $state(false);
 
-  function on_press(){
-    pressed = true;
+	function on_press() {
+		pressed = true;
 
-    setTimeout(()=>{
-      prepped = true;
-    }, 1000);
-  }
+		setTimeout(() => {
+			prepped = true;
+		}, 1000);
+	}
 </script>
 
-<section class="w-screen h-screen bg-noir">
-  <div class="size-full flex items-center justify-center">
-    <iframe
-      class="size-full transition-all ease-in-out duration-1000"
-      class:invisible={!prepped}
-      class:opacity-0={!prepped}
-      class:opacity-100={prepped}
-      src="/game/index.html" 
-      title="Godot Game"    
-      allow="autoplay; fullscreen; cmaf"
-    ></iframe>
+<section class="h-screen w-screen bg-noir">
+	<div class="flex size-full items-center justify-center">
+		<iframe
+			class="size-full transition-all duration-1000 ease-in-out"
+			class:invisible={!prepped}
+			class:opacity-0={!prepped}
+			class:opacity-100={prepped}
+			src="/game/index.html"
+			title="Godot Game"
+			allow="autoplay"
+		></iframe>
 
-    <div class="w-[80%] h-1/3 flex flex-col bg-slat rounded-3xl items-center justify-center absolute transition-all ease-in-out duration-1000"
-          class:scale-100={!pressed}
-          class:opacity-100={!pressed}
-          class:opacity-0={pressed}
-          class:scale-90={pressed}
-          class:invisible={prepped}
-          ontouchstart={on_press}
-          role="region">
-      <p class="text-4xl text-black font-jac text-center">What is this?</p>
-    </div>
-  </div>
+		<!-- ;fullscreen; cmaf -->
+
+		<div
+			class="absolute flex h-1/3 w-[80%] flex-col items-center justify-center rounded-3xl bg-slat transition-all duration-1000 ease-in-out"
+			class:scale-100={!pressed}
+			class:opacity-100={!pressed}
+			class:opacity-0={pressed}
+			class:scale-90={pressed}
+			class:invisible={prepped}
+			ontouchstart={on_press}
+			role="region"
+		>
+			<p class="text-center font-jac text-4xl text-black">What is this?</p>
+		</div>
+	</div>
 </section>
